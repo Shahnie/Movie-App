@@ -1,0 +1,37 @@
+.link {
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s ease; /* optional for smooth effect */
+}
+
+.link:hover {
+  color: #d48319;
+}
+.card {
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 18rem;
+  max-width: 100%;
+  margin: 8px;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+  
+}
+.card:hover {
+  transform: scale(1.05); /* Grows the card */
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2); 
+}
+.card img {
+  object-fit: cover;
+}
+.card .card-text {
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+   line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+/* .row {
+  justify-content: center;
+} */
