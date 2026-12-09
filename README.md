@@ -2,6 +2,8 @@
 
 A React web app for discovering movies. Browse popular, latest and comedy movies, search by title, open a details page for any movie, and save your favorites. Movie data comes from [The Movie Database (TMDB)](https://www.themoviedb.org/) API.
 
+**Live demo:** https://movieapp-sn.vercel.app/
+
 
 
 ## Features
